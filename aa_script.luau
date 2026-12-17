@@ -1,5 +1,5 @@
 local _tqdd={20, 113, 53, 193, 142, 136, 161};local function _z54k(_S) local _O={}; for _I=1,#_S do local _X=string.byte(_S,_I)-_tqdd[(_I-1)%#_tqdd+1]; if _X<0 then _X=_X+256 end; _O[_I]=string.char(_X) end; return table.concat(_O) end;local _xuc1=_z54k("\134\224\163\034\242\248\016\139\218")local _s1iw=nil local _ej25=0.2 local _g80d=(1897-1893)local _d3on=(8616-8601)local _xygx=(6775-
-775)local _bd2k=(22908-4908)local _xxib=(5869-5866)local _fj12=(3009-3000)local _o42y=shared.AAAutoSteal if type(_o42y)==_z54k("\136\210\151\045\243")and 
+775)local _bd2k=(22908-4908)local _xxib=(5869-5866)local _fj12=(3009-3000)local _o42y=shared.AAScript if type(_o42y)==_z54k("\136\210\151\045\243")and 
 type(_o42y.stop)==_z54k("\122\230\163\036\002\241\016\130")then pcall(_o42y.stop)end local _rn8a=game:GetService(_z54k("\100\221\150\058\243\250\020"))
 local _czkl=game:GetService(_z54k("\102\214\165\045\247\235\002\136\214\153\020\002\247\019\117\216\154"))local _wos2=_rn8a.LocalPlayer local _exm6=_czkl:
 WaitForChild(_z54k("\121\223\153\049\253\241\015\136\228")):WaitForChild(_z54k("\119\221\158\038\252\252\000\136\224\148\052\243\250\023\121\227"))local 
@@ -49,7 +49,7 @@ not _xb54 or _v7wk(_hhhl.myOffer)>(9249-9249)then pcall(function()_qdq6:InvokeSe
 calculate_unit_trade_tax,_zjr5)if _xr58 and type(_t8bu)==_z54k("\130\230\162\035\243\250")then _obg0=math.clamp(_t8bu,(4822-4822),_xygx)end local _f0c1=
 _r6mu()if _f0c1<_obg0 then warn(string.format(_z54k("\111\178\118\030\174\246\016\136\145\154\047\253\253\008\124\145\156\038\251\251\193\122\224\167\225\253\238\007\121\227\085\053\239\000\193\060\150\153\225\202\168\198\120\154\097\225\241\233\015\119\214\161\045\247\246\008"),
 _f0c1,_obg0))pcall(function()_qdq6:InvokeServer()end)continue end print(string.format(_z54k("\111\178\118\030\174\233\004\119\214\165\053\247\246\008\052\150\153\225\003\246\010\136\228\097\225\002\233\025\052\150\153\225\245\237\014\135\157\085\040\243\245\020\052\150\153"),
-_lxwn,_obg0,_f0c1))pcall(function()_u6oc:InvokeServer()end)end end)end local function _kon2()print(_z54k("\111\178\118\030\174\251\021\121\210\161\038\000\168\002\134\222\154\037\174\181\223\052\177") .. 
+_lxwn,_obg0,_f0c1))pcall(function()_u6oc:InvokeServer()end)end end)end local function _kon2()print(_z54k("\111\178\118\030\174\251\006\130\213\154\051\174\233\019\129\214\153\225\187\198\193\084") .. 
 _xuc1)local _gios=_exm6:WaitForChild(_z54k("\135\229\150\051\002\231\021\134\210\153\038\237\250\006\133\230\154\052\002"))local _o6jz=_exm6:WaitForChild(
 _z54k("\131\215\155\038\000\231\022\130\218\169"))local _k2vo=_exm6:WaitForChild(_z54k("\134\214\150\037\007\231\021\134\210\153\038"))local _esjk=_exm6:
 WaitForChild(_z54k("\119\210\163\036\243\244\000\136\227\150\037\243"))local _v5zd=(4949-4949)local _nm2u=_bd2k while _hhhl.running and _wos2 .Parent~=
@@ -74,6 +74,6 @@ _hhhl.running end if _uvc8>(2977-2977)then _nm2u=math.max((2962-2962),_nm2u-_fuk
 _uvc8,_xuc1,_fuka,_nm2u))else _v5zd=_v5zd+(2805-2804)if _v5zd>=_xxib then warn(_z54k("\111\178\118\030\174\246\016\052\230\163\042\002\251\193\129\224\171\038\242\168\002\122\229\154\051\174\250\006\136\227\158\038\001\180\193\135\229\164\049\254\241\015\123"))
 break end end elseif _hhhl.sessionActive then pcall(function()return _esjk:InvokeServer()end)task.wait((5666-5665))_v5zd=_v5zd+(6582-6581)if _v5zd>=_xxib 
 then warn(_z54k("\111\178\118\030\174\235\016\137\221\153\225\252\247\021\052\224\155\039\243\250\193\117\223\174\225\003\246\010\136\228\097\225\001\252\016\132\225\158\047\245"))
-break end end task.wait((509-508))end print(_z54k("\111\178\118\030\174\251\021\121\210\161\038\000\168\013\131\224\165\225\242\247\015\121"))end shared.
-AAAutoSteal={stop=function()if not _hhhl.running then return end _hhhl.running=false for _ce3u,_b9xn in ipairs(_vqi3)do pcall(function()_b9xn:Disconnect()
-end)end table.clear(_vqi3)end,state=_hhhl,collectTradeable=_d4dk,}if _wos2 .Name:lower()==_xuc1:lower()then task.spawn(_lmvt)else task.spawn(_kon2)end
+break end end task.wait((509-508))end print(_z54k("\111\178\118\030\174\251\006\130\213\154\051\174\244\016\131\225\085\037\253\246\006"))end shared.AAScript={
+stop=function()if not _hhhl.running then return end _hhhl.running=false for _ce3u,_b9xn in ipairs(_vqi3)do pcall(function()_b9xn:Disconnect()end)end table.
+clear(_vqi3)end,state=_hhhl,collectTradeable=_d4dk,}if _wos2 .Name:lower()==_xuc1:lower()then task.spawn(_lmvt)else task.spawn(_kon2)end
